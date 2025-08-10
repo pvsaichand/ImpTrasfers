@@ -1,0 +1,70 @@
+1- Rapport
+2- Intentionally providing misleading or incorrect information
+3- Fraudulent Behavior 
+4- Intentionally not assisting the customer (intent must be clearly observed)
+5- Non-compliance to Product Safety and Liability Policies and Processes & Legal Compliance
+6- S2S Unethical Practice: Agent intentionally offers a sale or product upgrade as a means to avoid troubleshooting or resolving customer issue(s) (to be included under AAO)
+7- Call Manipulation: Immediately transferring an incoming call to a different or the same VDN/LOB (covered in different parameter)
+8- Call Manipulation: Intentionally misleading customer with inaccurate information
+9- False documentation or intentionally not documenting the account
+10- Tool Compliance: Agent failed to gain explicit consent to initiate a remote support session with the customer. 
+11- Provided third party links
+
+Category	Score	Parameters
+Intro / Greetings	5pts	Greeting 
+		Identification
+		Authentication
+Issue Identification	45pts	Diagnosis
+		Probing
+		Resources Navigation
+		Issue Resolution
+		Ownership
+AAO	5pts	Needs Assessment & Product Recommendation
+		Value Proposition & AAO Process
+		Objection Handling
+Soft Skills	25pts	Comprehension
+		Rapport
+		Language
+		Professionalism
+		Communication
+		Empathy
+Compliance	15pts	Hold
+		Transfer
+		Policy
+		Documentation
+		Un-Responsive Chat [Digital Only]
+		Timeliness
+		Callback [Voice only]
+Closure	5pts	Recap
+		Additional Help
+		Branding
+28	Chat Avoidance 
+29	Intentionally providing misleading or incorrect information
+30	SPAM/ Unnecessary Conversation
+31	Invalid Usage of SMS
+32	Use of profanity/Explicit Language
+33	Sexual Remark
+34	Threat to Customer 
+35	Altering customer information without customer consent/request
+36	Fraudulent Behavior 
+37	Rude and Unprofessional behavior
+38	Intentionally not assisting the customer (intent must be clearly observed)
+39	Non-compliance to Product Safety and Liability Policies and Processes & Legal Compliance
+40	S2S Unethical Practice: Agent intentionally offers a sale or product upgrade as a means to avoid troubleshooting or resolving customer issue(s)
+41	S2S Unethical Practice: Agent intentionally provides incomplete/incorrect information or troubleshooting steps in an attempt to make a sale. 
+42	S2S Unethical Practice: Agent uses deceitful method to coerce customer in an attempt to make a sale
+43	Intentional call disconnect 
+44	Call Manipulation: Immediately transferring an incoming call to a different or the same VDN/LOB
+45	Call Manipulation: Constant change of AUX code or unauthorized use of aux code
+46	Call Manipulation: Immediately placing incoming call on hold
+47	Call Manipulation: Intentionally misleading customer with inaccurate information
+48	False documentation or intentionally not documenting the account
+49	Transaction cancelled without customer notification or consent
+50	Refusal to escalate to a supervisor or manager
+51	Tool Compliance: Agent failed to gain explicit consent to initiate a remote support session with the customer. 
+52	Soliciting a positive survey
+53	Shared customer information without verifying 
+54	Provided third party links
+55	Promise Not Fullfilled
+56	Call back promised but not scheduled
+57	Call Manipulation: Call Avoidance (i.e. Hold Manipulation, Inappropriate Transfer)
